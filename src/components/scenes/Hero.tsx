@@ -76,7 +76,7 @@ export default function Hero() {
               <span className="name name-back" ref={back}>Ahmed</span>{' '}
               <span className="name name-front" ref={front}>Al-Gammal</span>
             </h1>
-            <div className="man" ref={man}><Image src="/ahmed-portrait.webp" alt="Ahmed Al-Gammal in a black suit and tie" width={1469} height={2198} priority sizes="(max-width: 820px) 100vh, 90vh" /></div>
+            <div className="man" ref={man}><Image src="/ahmed-portrait-2.webp" alt="Ahmed Al-Gammal in a black suit and tie" width={1469} height={2198} priority sizes="(max-width: 820px) 100vh, 90vh" /></div>
             <div className="hero-foot" ref={foot}>
               <p>Lead front-end developer in Cairo, building web applications for banks, governments and global brands.</p>
               <p className="hero-links"><a className="btn" href="#work">See the work</a><Link className="btn btn-quiet" href="/cv">Résumé</Link></p>

@@ -20,7 +20,7 @@ export default function Contact() {
     <>
       <div className="lift" ref={root}><span id="contact" /></div>
       <section className="contact" aria-labelledby="contact-title">
-        <div className="contact-man" ref={man}><Image src="/ahmed-portrait.webp" alt="" width={1469} height={2198} sizes="(max-width: 820px) 100vw, 60vh" /></div>
+        <div className="contact-man" ref={man}><Image src="/ahmed-portrait-2.webp" alt="" width={1469} height={2198} sizes="(max-width: 820px) 100vw, 60vh" /></div>
         <div className="contact-text" ref={text}>
           <h2 id="contact-title">Tell me what you’re building.</h2>
           <a className="mail" href={`mailto:${personalInfo.email}`}>{personalInfo.email}</a>
