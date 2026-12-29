@@ -1,0 +1,24 @@
+:root {
+  --ink: #16182b;
+  --green: #00583f;
+  --blue: #0b4a9e;
+  --brown: #6d3a1c;
+  --coin: #ffb31a;
+  --face: 'Overpass Variable', 'Segoe UI', sans-serif;
+  --face-ar: 'Cairo Variable', 'Segoe UI', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--face); font-size: 1.125rem; line-height: 1.5; color: var(--ink); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, video { max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--coin); outline-offset: 3px; }
+
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 20px 7px; border: 2px solid transparent; border-radius: 6px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.btn-coin { background: var(--coin); color: var(--ink); }
+.btn-coin:hover { background: #ffc64d; }
+.btn-line { background: transparent; border-color: currentColor; }
+.btn-line:hover { background: rgb(255 255 255 / .14); }
