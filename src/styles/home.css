@@ -11,16 +11,23 @@ main h2 { text-wrap: balance; } main p { text-wrap: pretty; }
 .bar { position: fixed; z-index: 10; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: max(14px, env(safe-area-inset-top)) clamp(18px, 3.4vw, 48px) 0; color: #fff; mix-blend-mode: difference; pointer-events: none; }
 .bar a { pointer-events: auto; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 1rem; text-decoration: none; }
 .bar div { display: flex; gap: clamp(16px, 2.4vw, 34px); }
+.bar .bar-logo { transition: opacity .35s; } :root[data-intro='on'] .bar .bar-logo { opacity: 0; pointer-events: none; }
 .bar a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 
 /* Portrait and name */
-.hero { height: 380vh; }
+.hero { height: 720vh; }
+.landing-me { top: 45.4%; }
 .landing { position: absolute; top: 24%; }
-.hero .stage { background: radial-gradient(120% 90% at 50% 30%, #dcdcdc, #b0b0b0); isolation: isolate; }
+.hero .stage { background: radial-gradient(90% 80% at 50% 46%, #2b2d30, #111214 72%); isolation: isolate; }
+.portal { overflow: hidden; visibility: hidden; }
+.portrait { background: radial-gradient(120% 90% at 50% 30%, #dcdcdc, #b0b0b0); isolation: isolate; }
+.logo-stage { z-index: 5; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; pointer-events: none; } .logo-stage[data-ready] { opacity: 1; }
+.flat-logo { position: absolute; inset: 0; display: grid; place-items: center; color: #dfe2e4; } .flat-logo svg { width: min(44svh, 58vw); height: auto; }
+.opening { position: absolute; z-index: 6; left: 20px; right: 20px; bottom: 7svh; text-align: center; color: #fff; font-size: clamp(1.125rem, 1.7vw, 1.5rem); font-weight: 600; }
 .name { position: absolute; left: 0; right: 0; text-align: center; font-weight: 800; line-height: .74; letter-spacing: -.045em; white-space: nowrap; will-change: transform; }
 .name-back { top: 15svh; font-size: min(23.4vw, 62svh); font-stretch: 125%; }
 .name-front { z-index: 2; bottom: 21svh; font-size: min(16.2vw, 38svh); font-stretch: 112%; color: #fff; mix-blend-mode: difference; }
-.man { position: absolute; z-index: 1; left: 50%; bottom: 0; height: 89svh; aspect-ratio: 776 / 1160; transform: translateX(-50%); transform-origin: 47% 81%; will-change: transform; }
+.man { position: absolute; z-index: 1; left: 50%; bottom: 0; height: 89svh; aspect-ratio: 1746 / 2610; transform: translateX(-50%); transform-origin: 47% 81%; will-change: transform; }
 .man img { width: 100%; height: 100%; }
 .hero-foot { position: absolute; z-index: 3; left: clamp(18px, 3.4vw, 48px); right: clamp(18px, 3.4vw, 48px); bottom: clamp(20px, 4svh, 40px); display: flex; justify-content: space-between; align-items: flex-end; }
 .hero-foot > p:first-child { max-width: 20.5em; font-weight: 500; line-height: 1.38; }
@@ -99,7 +106,7 @@ main h2 { text-wrap: balance; } main p { text-wrap: pretty; }
 .lift { position: relative; z-index: -1; height: 200svh; margin: -100svh 0; pointer-events: none; }
 .lift span { position: absolute; top: 50%; }
 .contact { position: sticky; bottom: 0; z-index: 0; height: 100vh; height: 100svh; overflow: hidden; background: #17181a; color: #fff; }
-.contact-man { position: absolute; right: 5vw; bottom: 0; height: 90svh; aspect-ratio: 776 / 1160; } .contact-man img { width: 100%; height: 100%; }
+.contact-man { position: absolute; right: 5vw; bottom: 0; height: 90svh; aspect-ratio: 1746 / 2610; } .contact-man img { width: 100%; height: 100%; }
 .contact-man::after { content: ''; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, #17181a 92%); }
 .contact-text { position: absolute; left: clamp(20px, 7vw, 120px); top: 50%; margin-top: -8.5em; width: min(54vw, 780px); }
 .contact h2 { font-size: clamp(2.6rem, 6vw, 5.8rem); font-weight: 700; line-height: .98; letter-spacing: -.04em; }
@@ -111,6 +118,7 @@ main h2 { text-wrap: balance; } main p { text-wrap: pretty; }
   body { font-size: 1.0625rem; }
   .bar div { gap: 16px; } .bar a { font-size: .9375rem; }
   .sheet-over, .sheet-over > .stage, .role { border-radius: 24px 24px 0 0; }
+  .opening { text-wrap: balance; }
   .name-back { top: 12svh; font-size: 40vw; font-stretch: 70%; }
   .name-front { bottom: 27svh; font-size: 27vw; font-stretch: 62%; letter-spacing: -.03em; }
   .man { height: 80svh; }

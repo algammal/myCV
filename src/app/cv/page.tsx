@@ -22,12 +22,12 @@ export default function CV() {
   return (
     <div className="cv">
       <div className="cv-bar">
-        <Link href="/"><Logo size={26} /><span>Back to the site</span></Link>
+        <Link href="/"><Logo size={40} /><span>Back to the site</span></Link>
         <SaveButtons />
       </div>
       <main className="sheet">
         <header className="cv-head">
-          <Image src="/ahmed-head.jpg" alt="Portrait of Ahmed Al-Gammal" width={440} height={540} priority sizes="150px" />
+          <Image src="/portrait-head.jpg" alt="Portrait of Ahmed Al-Gammal" width={990} height={1215} priority sizes="150px" />
           <div><h1>{personalInfo.name}</h1><p>{personalInfo.title}</p></div>
         </header>
         <div className="cv-side">

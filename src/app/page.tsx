@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <nav className="bar" aria-label="Main">
-        <a href="#top" aria-label="Back to the top"><Logo size={30} /></a>
+        <a className="bar-logo" href="#top" aria-label="Back to the top"><Logo size={52} /></a>
         <div><a href="#work">Work</a><a href="#career">Career</a><a href="#contact">Contact</a><Link href="/cv">Résumé</Link></div>
       </nav>
       <main>
