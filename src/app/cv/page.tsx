@@ -27,7 +27,7 @@ export default function CV() {
       </div>
       <main className="sheet">
         <header className="cv-head">
-          <Image src="/portrait-head.jpg" alt="Portrait of Ahmed Al-Gammal" width={990} height={1215} priority sizes="150px" />
+          <Image src="/ahmed-headshot.jpg" alt="Portrait of Ahmed Al-Gammal" width={990} height={1214} priority sizes="150px" />
           <div><h1>{personalInfo.name}</h1><p>{personalInfo.title}</p></div>
         </header>
         <div className="cv-side">
