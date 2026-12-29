@@ -1,18 +1,22 @@
-import type { Metadata } from 'next';
-import '@/styles/globals.css';
+import type { Metadata, Viewport } from 'next';
+import '@fontsource-variable/archivo/wdth.css';
+import '@/styles/base.css';
+
+const title = 'Ahmed Al-Gammal, lead front-end developer';
+const description = 'Ahmed Nader Al-Gammal is a lead front-end developer in Cairo: TPAY, IBM and fifteen client projects for banks, governments and global brands.';
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const metadata: Metadata = {
-  title: 'Ahmed Nader Al-Gammal — Lead Frontend Developer',
-  description:
-    'Portfolio and CV of Ahmed Nader Al-Gammal, Lead Frontend Developer with 10+ years of experience building enterprise web applications.',
-  keywords: ['Frontend Developer', 'React', 'Vue', 'Lead Developer', 'Cairo', 'Egypt'],
+  metadataBase: new URL(host ? `https://${host}` : 'http://localhost:3000'),
+  title: { default: title, template: '%s, Ahmed Al-Gammal' },
+  description,
+  keywords: ['Front-end developer', 'React', 'Vue', 'Next.js', 'Lead developer', 'Cairo', 'Egypt'],
   authors: [{ name: 'Ahmed Nader Al-Gammal' }],
-  openGraph: {
-    title: 'Ahmed Nader Al-Gammal — Lead Frontend Developer',
-    description: 'Portfolio and CV of Ahmed Nader Al-Gammal',
-    type: 'website',
-  },
+  openGraph: { title, description, type: 'website' },
+  twitter: { card: 'summary_large_image' },
 };
+
+export const viewport: Viewport = { themeColor: '#111214', viewportFit: 'cover' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

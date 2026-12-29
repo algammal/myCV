@@ -1,0 +1,18 @@
+/* The portrait is black and white, so the site is too. Colour only comes from the work. */
+:root { --ink: #111214; --paper: #f2f3f3; --wall: #c6c7c8; --soft: #54585c; --face: 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--face); font-size: 1.125rem; line-height: 1.5; color: var(--ink); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #2f7bff; outline-offset: 3px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 8px 22px; border: 2px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; line-height: 1.2; text-decoration: none; }
+.btn:hover { background: #33373b; border-color: #33373b; }
+.btn-quiet, .btn-line { background: transparent; color: inherit; border-color: currentColor; }
+.btn-quiet:hover, .btn-line:hover { background: rgb(128 128 128 / .25); border-color: currentColor; }
+.btn-light { background: #fff; border-color: #fff; color: var(--ink); }
+.btn-light:hover { background: #dfe3e8; border-color: #dfe3e8; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
